@@ -1,3 +1,8 @@
+### 3.2.1
+
+#### Bug fixes
+- The telephone number update endpoint now requires a logged-in customer and only updates addresses belonging to that customer.
+
 ### 3.2.0
 
 ### What's new
